@@ -278,7 +278,7 @@ class _ProfilePageState extends State<ProfilePage> {
             radius: 60,
             backgroundColor: Colors.teal[800],
             child: const Icon(
-              Icons.person,
+              Icons.person_2_outlined,
               size: 60,
               color: Colors.white,
             ),
